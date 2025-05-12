@@ -7,6 +7,7 @@ src/index.ts
 src/models/Block.ts
 src/models/ChartContent.ts
 src/models/ChartContentDatasetsInner.ts
+src/models/CodeContent.ts
 src/models/TableContent.ts
 src/models/TextContent.ts
 src/models/index.ts

@@ -4,6 +4,8 @@ pub mod chart_content;
 pub use self::chart_content::ChartContent;
 pub mod chart_content_datasets_inner;
 pub use self::chart_content_datasets_inner::ChartContentDatasetsInner;
+pub mod code_content;
+pub use self::code_content::CodeContent;
 pub mod table_content;
 pub use self::table_content::TableContent;
 pub mod text_content;

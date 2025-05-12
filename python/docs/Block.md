@@ -8,6 +8,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **type** | **str** | type of block | 
 **chart_content** | [**ChartContent**](ChartContent.md) |  | [optional] 
+**code_content** | [**CodeContent**](CodeContent.md) |  | [optional] 
 **table_content** | [**TableContent**](TableContent.md) |  | [optional] 
 **text_content** | [**TextContent**](TextContent.md) |  | [optional] 
 

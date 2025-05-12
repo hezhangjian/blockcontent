@@ -6,6 +6,7 @@ README.md
 docs/Block.md
 docs/ChartContent.md
 docs/ChartContentDatasetsInner.md
+docs/CodeContent.md
 docs/TableContent.md
 docs/TextContent.md
 git_push.sh
@@ -15,6 +16,7 @@ src/lib.rs
 src/models/block.rs
 src/models/chart_content.rs
 src/models/chart_content_datasets_inner.rs
+src/models/code_content.rs
 src/models/mod.rs
 src/models/table_content.rs
 src/models/text_content.rs
